@@ -1,0 +1,32 @@
+body{
+    background-color: rgba(153, 202, 185, 0.594);
+    display: flex;
+    justify-content: center;
+}
+.box{
+    width: 500px;
+    padding: 30px;
+    border-radius: 10px;
+    background-color: brown;
+    margin-top: 100px; 
+    text-align: center;
+}
+.box h2{
+    color: white;
+    font-size: 30px;
+}
+.box input{
+    padding: 10px 20px ;
+    outline: none;
+    border-radius: 5px;
+    border: none;
+}
+.box button{
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+}
+.box h3{
+    color: white;
+    font-size: 20px;
+}
